@@ -464,37 +464,6 @@ footer {
     margin-top: 36px;
 }
 
-.map-section {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
-    align-items: center;
-    background-color: var(--color-tint);
-    border-radius: 14px;
-    padding: 20px;
-}
-
-.map-text p {
-    font-size: 14px;
-    margin-bottom: 4px;
-}
-
-.map-box {
-    position: relative;
-    height: 160px;
-    border-radius: 12px;
-    background-color: #e3ebe6;
-}
-
-.pin {
-    position: absolute;
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background-color: var(--color-main);
-    border: 2px solid var(--color-white);
-}
-
 /* ===== البطاقات: الكلام فوق الصورة ===== */
 .grid-3 {
     display: grid;
@@ -605,7 +574,6 @@ footer {
     .layout,
     .related-grid,
     .grid-3,
-    .map-section,
     .footer-grid {
         grid-template-columns: 1fr;
     }
@@ -651,41 +619,6 @@ footer {
     .grid-3 .place-card {
         height: 240px;
     }
-}
-
-/* ===== أزرار الأماكن في قسم الخريطة ===== */
-.map-places {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.map-places a {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    background-color: var(--color-white);
-    color: var(--color-text);
-    text-decoration: none;
-    padding: 6px 14px;
-    border-radius: 999px;
-    border: 1px solid var(--color-border);
-    font-size: 14px;
-    transition: background-color 0.2s, color 0.2s;
-}
-
-.map-places .icon {
-    font-size: 17px;
-    color: var(--color-main);
-}
-
-.map-places a:hover {
-    background-color: var(--color-main);
-    color: var(--color-white);
-}
-
-.map-places a:hover .icon {
-    color: var(--color-white);
 }
 
 /* ===== الفوتر: غامق أنيق ===== */
@@ -769,4 +702,99 @@ footer {
     margin-top: 12px;
     padding-top: 8px;
     font-size: 11px;
+}
+/* ===== الخريطة التفاعلية (Leaflet) ===== */
+.map-head p {
+    font-size: 14px;
+    color: var(--color-soft);
+    margin-bottom: 12px;
+}
+
+.map-big {
+    height: 460px;
+    border-radius: 14px;
+    border: 1px solid var(--color-border);
+    z-index: 0;
+}
+
+.map-small {
+    height: 220px;
+    border-radius: 12px;
+    border: 1px solid var(--color-border);
+    margin: 10px 0 14px;
+    z-index: 0;
+}
+
+/* الدبوس: دائرة بلون التصنيف */
+.pin {
+    border-radius: 50%;
+    border: 3px solid var(--color-white);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.pin-historical { background-color: var(--color-main); }
+.pin-nature     { background-color: #4f7a3f; }
+.pin-religious  { background-color: #3c6585; }
+
+/* مفتاح الألوان تحت الخريطة */
+.map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 10px;
+    font-size: 14px;
+    color: var(--color-soft);
+}
+
+.map-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.map-legend .dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* النافذة اللي بتطلع لما نكبس على الدبوس */
+.map-popup {
+    width: 170px;
+    font-family: "IBM Plex Sans Arabic", Tahoma, Arial, sans-serif;
+    text-align: right;
+}
+
+.map-popup img {
+    width: 100%;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.map-popup strong {
+    display: block;
+    font-size: 15px;
+}
+
+.map-popup span {
+    display: block;
+    font-size: 12px;
+    color: var(--color-soft);
+    margin-bottom: 4px;
+}
+
+.map-popup a {
+    color: var(--color-main);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+@media (max-width: 760px) {
+    .map-big {
+        height: 340px;
+    }
 }
