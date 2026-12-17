@@ -704,44 +704,115 @@ footer {
     font-size: 11px;
 }
 /* ===== الخريطة التفاعلية (Leaflet) ===== */
-.map-head p {
+.map-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 24px;
+    align-items: center;
+    background-color: var(--color-tint);
+    border-radius: 18px;
+    padding: 24px;
+}
+
+.map-info p {
     font-size: 14px;
     color: var(--color-soft);
     margin-bottom: 12px;
 }
 
-.map-big {
-    height: 460px;
-    border-radius: 14px;
+/* الخريطة نفسها: خلفية فاتحة والأردن مرسوم فوقها */
+.map-big,
+.map-small {
+    background: radial-gradient(circle at 50% 40%, #fffaf5, #f6ece3);
+    border-radius: 16px;
     border: 1px solid var(--color-border);
     z-index: 0;
+}
+
+.map-big {
+    height: 520px;
 }
 
 .map-small {
-    height: 220px;
-    border-radius: 12px;
-    border: 1px solid var(--color-border);
+    height: 260px;
     margin: 10px 0 14px;
-    z-index: 0;
 }
 
-/* الدبوس: دائرة بلون التصنيف */
+/* ظل ناعم تحت شكل الأردن */
+.jordan-shape {
+    filter: drop-shadow(0 8px 12px rgba(120, 70, 40, 0.18));
+}
+
+/* أسماء المدن */
+.city-label {
+    background: none;
+    border: none;
+    box-shadow: none;
+    color: var(--color-soft);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 0;
+}
+
+.city-label::before {
+    display: none;
+}
+
+/* الدبوس: شكل نقطة الموقع بلون التصنيف */
+.pin-wrap {
+    background: none;
+    border: none;
+}
+
 .pin {
-    border-radius: 50%;
+    display: block;
+    position: relative;
+    width: 26px;
+    height: 26px;
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
     border: 3px solid var(--color-white);
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+    box-shadow: -2px 3px 6px rgba(0, 0, 0, 0.30);
+    transition: transform 0.2s;
+}
+
+.pin::after {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--color-white);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.pin-small .pin {
+    width: 20px;
+    height: 20px;
+    border-width: 2px;
+}
+
+.pin-small .pin::after {
+    width: 6px;
+    height: 6px;
+}
+
+.pin-wrap:hover .pin {
+    transform: rotate(-45deg) scale(1.15);
 }
 
 .pin-historical { background-color: var(--color-main); }
 .pin-nature     { background-color: #4f7a3f; }
 .pin-religious  { background-color: #3c6585; }
 
-/* مفتاح الألوان تحت الخريطة */
+/* مفتاح الألوان */
 .map-legend {
     display: flex;
     flex-wrap: wrap;
     gap: 16px;
-    margin-top: 10px;
+    margin-bottom: 14px;
     font-size: 14px;
     color: var(--color-soft);
 }
@@ -752,14 +823,50 @@ footer {
     gap: 6px;
 }
 
-.map-legend .dot {
+.dot {
     width: 12px;
     height: 12px;
     border-radius: 50%;
     display: inline-block;
+    flex-shrink: 0;
+}
+
+/* قائمة أسماء الأماكن جنب الخريطة */
+.map-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.map-list button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--color-text);
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.map-list button:hover {
+    border-color: var(--color-main);
+    background-color: #fffaf6;
 }
 
 /* النافذة اللي بتطلع لما نكبس على الدبوس */
+.leaflet-popup-content-wrapper {
+    border-radius: 14px;
+}
+
 .map-popup {
     width: 170px;
     font-family: "IBM Plex Sans Arabic", Tahoma, Arial, sans-serif;
@@ -793,8 +900,24 @@ footer {
     text-decoration: none;
 }
 
+.popup-links {
+    display: flex;
+    gap: 12px;
+}
+
+.leaflet-tooltip {
+    font-family: "IBM Plex Sans Arabic", Tahoma, Arial, sans-serif;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
 @media (max-width: 760px) {
+    .map-layout {
+        grid-template-columns: 1fr;
+        padding: 16px;
+    }
+
     .map-big {
-        height: 340px;
+        height: 440px;
     }
 }
