@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قلعة الكرك</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="index.html"><span class="icon">explore</span>دليل الأردن</a>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="historical.html">تاريخي</a>
+            <a href="nature.html">طبيعة</a>
+            <a href="religious.html">ديني</a>
+            <a href="about.html">عن الدليل</a>
+        </nav>
+        <div class="search">
+            <span class="icon">search</span>
+            <input type="search" id="search-input" placeholder="ابحث عن مكان…" aria-label="ابحث عن مكان" autocomplete="off">
+            <ul id="search-results" class="search-results" hidden></ul>
+        </div>
+    </header>
+
+    <div class="hero">
+        <img src="images/karak1.webp" alt="قلعة الكرك وأسوارها الحجرية على قمة التلة، ومدينة الكرك والوادي حولها">
+        <div class="hero-text">
+            <p class="crumb"><a href="index.html">الرئيسية</a> › <a href="historical.html">تاريخي</a> › قلعة الكرك</p>
+            <h1>قلعة الكرك</h1>
+            <p class="tagline">قلعة على حافة الجبل… تروي حكايات الفرسان</p>
+            <div class="chips">
+                <span class="chip"><span class="icon">location_on</span>الكرك</span>
+                <span class="chip"><span class="icon">fort</span>قلعة تاريخية</span>
+                <span class="chip"><span class="icon">schedule</span>2 - 3 ساعات</span>
+            </div>
+        </div>
+    </div>
+
+    <main>
+
+        <div class="layout">
+
+            <div class="content">
+
+                <section class="card">
+                    <h2><span class="icon-box"><span class="icon">menu_book</span></span>نبذة عن المكان</h2>
+                    <p>تُعدّ قلعة الكرك حصناً تاريخياً شامخاً يقع في مدينة الكرك جنوب الأردن. شيّد الصليبيون هذه القلعة في القرن الثاني عشر الميلادي لتكون نقطة استراتيجية لمراقبة طرق التجارة. وتكمن أهمية القلعة التاريخية في تصاميمها العسكرية الفريدة ودورها البارز في المعارك بين المسلمين والصليبيين بقيادة صلاح الدين الأيوبي. تضم القلعة معالم معمارية مذهلة مثل الأسوار الخارجية الضخمة، والممرات السرية، والسراديب المظلمة. ويمكن للزوار استكشاف القاعات الحجرية الواسعة والتمتع بالمنظر البانورامي الخلاب من فوق أسوارها على المناطق المجاورة. وأكثر ما يميز قلعة الكرك هو هندستها المعمارية الحجرية العريقة التي تحكي قصص الصمود وعراقة التاريخ الأردني.</p>
+                </section>
+
+                <section class="card listen">
+                    <h2><span class="icon-box"><span class="icon">headphones</span></span>استمع للنبذة</h2>
+                    <audio controls src="audio/karak.mp3"></audio>
+                </section>
+
+                <section class="card">
+                    <h2><span class="icon-box"><span class="icon">photo_library</span></span>معرض الصور</h2>
+                    <div class="gallery">
+                        <a href="images/karak2.webp" target="_blank">
+                            <img src="images/karak2.webp" alt="منظر بعيد لقلعة الكرك فوق التلة عند الغروب">
+                        </a>
+                        <a href="images/karak3.webp" target="_blank">
+                            <img src="images/karak3.webp" alt="أقواس حجرية مقببة في ساحة البرج الرئيسي داخل قلعة الكرك">
+                        </a>
+                        <a href="images/karak4.webp" target="_blank">
+                            <img src="images/karak4.webp" alt="ممر طويل بسقف مقبب داخل قلعة الكرك">
+                        </a>
+                        <a href="images/karak5.webp" target="_blank">
+                            <img src="images/karak5.webp" alt="بقايا جدران وأبراج قلعة الكرك الحجرية">
+                        </a>
+                    </div>
+                    <p class="note"><span class="icon">zoom_in</span>اضغط على الصورة لتكبيرها</p>
+                </section>
+
+            </div>
+
+            <aside>
+
+                <section class="card info">
+                    <h2><span class="icon-box"><span class="icon">event_note</span></span>معلومات الزيارة</h2>
+                    <ul>
+                        <li>
+                            <span class="icon">schedule</span>
+                            <div><strong>أوقات الدوام</strong>مفتوحة طوال أيام الأسبوع، من 8:00 صباحاً حتى 4:00 مساءً شتاءً، وحتى 6:00 مساءً صيفاً.</div>
+                        </li>
+                        <li>
+                            <span class="icon">wb_sunny</span>
+                            <div><strong>أفضل وقت للزيارة</strong>الربيع والخريف لاعتدال الطقس، ويفضّل الصباح لأخذ الوقت الكافي للاستكشاف.</div>
+                        </li>
+                        <li>
+                            <span class="icon">hourglass_top</span>
+                            <div><strong>مدة الزيارة التقريبية</strong>من ساعتين إلى 3 ساعات</div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="card">
+                    <h2><span class="icon-box"><span class="icon">map</span></span>الموقع</h2>
+                    <p>مدينة الكرك، جنوب الأردن.</p>
+                    <div id="place-map" class="map-small" data-place="karak" dir="ltr"></div>
+                    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Karak+Castle+Jordan" target="_blank"><span class="icon">near_me</span>افتح على الخريطة</a>
+                </section>
+
+            </aside>
+
+        </div>
+
+        <section class="related">
+            <h2><span class="icon-box"><span class="icon">travel_explore</span></span>أماكن أخرى من نفس التصنيف</h2>
+            <div class="related-grid">
+                <a class="place-card" href="petra.html">
+                    <img src="images/petra1.webp" alt="منظر عام لمدينة البتراء الأثرية">
+                    <span>البتراء<span class="icon">arrow_back</span></span>
+                </a>
+                <a class="place-card" href="jerash.html">
+                    <img src="images/jerash1.webp" alt="الساحة البيضاوية في جرش وأعمدتها الرومانية المصطفة على شكل نصف دائرة">
+                    <span>جرش<span class="icon">arrow_back</span></span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <strong>دليل الأردن</strong>
+                <p>دليل تفاعلي لأجمل أماكن الأردن، بالصورة والصوت والفيديو.</p>
+            </div>
+            <div>
+                <strong>التصنيفات</strong>
+                <a href="historical.html">تاريخي</a>
+                <a href="nature.html">طبيعة</a>
+                <a href="religious.html">ديني</a>
+            </div>
+            <div>
+                <strong>عن المشروع</strong>
+                <p>مادة الوسائط المتعددة CS281<br>Team Petra · جامعة اليرموك</p>
+                <a href="about.html">المصادر والتراخيص</a>
+            </div>
+        </div>
+        <p class="copyright">© 2026 دليل الأردن · الصور من Wikimedia Commons وPexels وUnsplash وفق تراخيصها.</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="places.js"></script>
+    <script src="map.js"></script>
+    <script src="search.js"></script>
+    <script src="lightbox.js"></script>
+</body>
+
+</html>
