@@ -21,7 +21,13 @@
             <a href="historical.html">تاريخي</a>
             <a href="nature.html">طبيعة</a>
             <a href="religious.html">ديني</a>
+            <a href="about.html">عن الدليل</a>
         </nav>
+        <div class="search">
+            <span class="icon">search</span>
+            <input type="search" id="search-input" placeholder="ابحث عن مكان…" aria-label="ابحث عن مكان" autocomplete="off">
+            <ul id="search-results" class="search-results" hidden></ul>
+        </div>
     </header>
 
     <div class="hero">
@@ -137,6 +143,7 @@
             <div>
                 <strong>عن المشروع</strong>
                 <p>مادة الوسائط المتعددة CS281<br>Team Petra · جامعة اليرموك</p>
+                <a href="about.html">المصادر والتراخيص</a>
             </div>
         </div>
         <p class="copyright">© 2026 دليل الأردن · الصور من Wikimedia Commons وPexels وUnsplash وفق تراخيصها.</p>
@@ -144,7 +151,10 @@
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
         integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="places.js"></script>
     <script src="map.js"></script>
+    <script src="search.js"></script>
+    <script src="lightbox.js"></script>
 </body>
 
 </html>

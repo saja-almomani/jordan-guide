@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عن الدليل</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="index.html"><span class="icon">explore</span>دليل الأردن</a>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="historical.html">تاريخي</a>
+            <a href="nature.html">طبيعة</a>
+            <a href="religious.html">ديني</a>
+            <a href="about.html" class="active">عن الدليل</a>
+        </nav>
+        <div class="search">
+            <span class="icon">search</span>
+            <input type="search" id="search-input" placeholder="ابحث عن مكان…" aria-label="ابحث عن مكان" autocomplete="off">
+            <ul id="search-results" class="search-results" hidden></ul>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-title">
+            <p class="crumb-dark"><a href="index.html">الرئيسية</a> › عن الدليل</p>
+            <h1>عن الدليل</h1>
+            <p>دليل الأردن موقع سياحي تفاعلي يعرّف بتسعة من أجمل أماكن الأردن، بالصورة والصوت والفيديو والخريطة.</p>
+        </section>
+
+        <section class="card">
+            <h2><span class="icon-box"><span class="icon">lightbulb</span></span>فكرة الدليل</h2>
+            <p>المعلومات عن الأماكن السياحية في الأردن موزعة على مصادر كثيرة، وأغلبها نصوص. لذلك جمعنا في هذا الدليل كل ما يحتاجه الزائر عن كل مكان في صفحة واحدة: نبذة مكتوبة ومسموعة، ومعرض صور، وفيديو لبعض الأماكن، ومعلومات الزيارة، وموقع المكان على الخريطة. والأماكن مقسمة إلى ثلاثة تصنيفات: تاريخي، وطبيعة، وديني.</p>
+        </section>
+
+        <section class="card">
+            <h2><span class="icon-box"><span class="icon">groups</span></span>فريق العمل</h2>
+            <p>صمم الدليل فريق Team Petra ضمن مشروع مادة الوسائط المتعددة CS281 في جامعة اليرموك، بإشراف الدكتور نواف السريحين.</p>
+            <ul class="team">
+                <li><strong>سجى أحمد صالح المومني</strong></li>
+                <li><strong>سرى أحمد صالح المومني</strong></li>
+                <li><strong>مرح أمجد سالم اللطايفة</strong></li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2><span class="icon-box"><span class="icon">code</span></span>التقنيات المستخدمة</h2>
+            <ul class="tech">
+                <li><strong>HTML و CSS:</strong> بناء الصفحات وتنسيقها، وتصميم يتجاوب مع شاشة الجوال.</li>
+                <li><strong>JavaScript:</strong> البحث عن الأماكن، وتكبير الصور، والخريطة التفاعلية.</li>
+                <li><strong>Leaflet:</strong> مكتبة مفتوحة المصدر لرسم الخريطة.</li>
+                <li><strong>الوسائط:</strong> صور WebP، وصوت MP3، وفيديو MP4 بترميز H.264.</li>
+                <li><strong>GitHub Pages:</strong> نشر الموقع على الإنترنت.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2><span class="icon-box"><span class="icon">photo_library</span></span>مصادر الصور وتراخيصها</h2>
+            <p>جميع الصور من مكتبات مفتوحة (Wikimedia Commons و Pexels و Unsplash)، ومستخدمة وفق تراخيصها، مع ذكر اسم المصوّر.</p>
+            <div class="table-wrap">
+                <table class="sources">
+                    <thead>
+                        <tr><th>الملف</th><th>المكان</th><th>المصوّر</th><th>المصدر</th><th>الترخيص</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>petra1.webp</td><td>البتراء</td><td dir="ltr">Leon Petrosyan</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 3.0</td></tr>
+                        <tr><td>petra2.webp</td><td>البتراء</td><td dir="ltr">Diego Delso</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 3.0</td></tr>
+                        <tr><td>petra3.webp</td><td>البتراء</td><td dir="ltr">twiga-swala</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 2.0</td></tr>
+                        <tr><td>petra4.webp</td><td>البتراء</td><td dir="ltr">Jean Housen</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 3.0</td></tr>
+                        <tr><td>petra5.webp</td><td>البتراء</td><td dir="ltr">Michael Gunther</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>jerash1.webp</td><td>جرش</td><td dir="ltr">Hisham Zayadneh</td><td>Pexels</td><td dir="ltr">Pexels License</td></tr>
+                        <tr><td>jerash2.webp</td><td>جرش</td><td dir="ltr">Hisham Mansour Zayadnh</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>jerash3.webp</td><td>جرش</td><td dir="ltr">Hongbin</td><td>Unsplash</td><td dir="ltr">Unsplash License</td></tr>
+                        <tr><td>jerash4.webp</td><td>جرش</td><td dir="ltr">AXP Photography</td><td>Pexels</td><td dir="ltr">Pexels License</td></tr>
+                        <tr><td>jerash5.webp</td><td>جرش</td><td dir="ltr">Francesco Ungaro</td><td>Pexels</td><td dir="ltr">Pexels License</td></tr>
+                        <tr><td>karak1.webp</td><td>قلعة الكرك</td><td dir="ltr">Dosseman</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>karak2.webp</td><td>قلعة الكرك</td><td dir="ltr">Adeeb Atwan</td><td>Wikimedia Commons</td><td dir="ltr">CC BY 3.0</td></tr>
+                        <tr><td>karak3.webp</td><td>قلعة الكرك</td><td dir="ltr">Dosseman</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>karak4.webp</td><td>قلعة الكرك</td><td dir="ltr">Michael Gunther</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>karak5.webp</td><td>قلعة الكرك</td><td dir="ltr">LBM1948</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>wadirum1.webp</td><td>وادي رم</td><td dir="ltr">Daniel Case</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 3.0</td></tr>
+                        <tr><td>wadirum2.webp</td><td>وادي رم</td><td dir="ltr">twiga-swala</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 2.0</td></tr>
+                        <tr><td>wadirum3.webp</td><td>وادي رم</td><td dir="ltr">anagh</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 3.0</td></tr>
+                        <tr><td>wadirum4.webp</td><td>وادي رم</td><td dir="ltr">Faraheed</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>wadirum5.webp</td><td>وادي رم</td><td dir="ltr">Belal alnaimi</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 3.0</td></tr>
+                        <tr><td>deadsea1.webp</td><td>البحر الميت</td><td dir="ltr">Faris El-Gwely</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 3.0</td></tr>
+                        <tr><td>deadsea2.webp</td><td>البحر الميت</td><td dir="ltr">Dony-me</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>deadsea3.webp</td><td>البحر الميت</td><td dir="ltr">Gusjer</td><td>Wikimedia Commons</td><td dir="ltr">CC BY 2.0</td></tr>
+                        <tr><td>deadsea4.webp</td><td>البحر الميت</td><td dir="ltr">Darya Chervatyuk</td><td>Pexels</td><td dir="ltr">Pexels License</td></tr>
+                        <tr><td>deadsea5.webp</td><td>البحر الميت</td><td dir="ltr">Ula H</td><td>Pexels</td><td dir="ltr">Pexels License</td></tr>
+                        <tr><td>ajloun1.webp</td><td>غابات عجلون</td><td dir="ltr">Osama Hajjaj</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 3.0</td></tr>
+                        <tr><td>ajloun2.webp</td><td>غابات عجلون</td><td dir="ltr">Sura Al-Majali</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>ajloun3.webp</td><td>غابات عجلون</td><td dir="ltr">ZiadAbdullah</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>ajloun4.webp</td><td>غابات عجلون</td><td dir="ltr">Randa107</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>ajloun5.webp</td><td>غابات عجلون</td><td dir="ltr">Mohammad hajeer</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>maghtas1.webp</td><td>المغطس</td><td dir="ltr">Faraheed</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>maghtas2.webp</td><td>المغطس</td><td dir="ltr">Producer</td><td>Wikimedia Commons</td><td dir="ltr">CC BY 2.5</td></tr>
+                        <tr><td>maghtas3.webp</td><td>المغطس</td><td dir="ltr">High Contrast</td><td>Wikimedia Commons</td><td dir="ltr">CC BY 3.0 DE</td></tr>
+                        <tr><td>maghtas4.webp</td><td>المغطس</td><td dir="ltr">Dilip Poddar</td><td>Unsplash</td><td dir="ltr">Unsplash License</td></tr>
+                        <tr><td>maghtas5.webp</td><td>المغطس</td><td dir="ltr">Dilip Poddar</td><td>Unsplash</td><td dir="ltr">Unsplash License</td></tr>
+                        <tr><td>nebo1.webp</td><td>جبل نيبو</td><td dir="ltr">brokenadmiral_</td><td>Pexels</td><td dir="ltr">Pexels License</td></tr>
+                        <tr><td>nebo2.webp</td><td>جبل نيبو</td><td dir="ltr">Dilip Poddar</td><td>Unsplash</td><td dir="ltr">Unsplash License</td></tr>
+                        <tr><td>nebo3.webp</td><td>جبل نيبو</td><td dir="ltr">Osama Shukir Muhammed Amin</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>nebo4.webp</td><td>جبل نيبو</td><td dir="ltr">Osama Shukir Muhammed Amin</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>nebo5.webp</td><td>جبل نيبو</td><td dir="ltr">Mohammad hajeer</td><td>Wikimedia Commons</td><td dir="ltr">CC BY 4.0</td></tr>
+                        <tr><td>seven-sleepers1.webp</td><td>كهف أهل الكهف</td><td dir="ltr">Bashar Tabbah</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>seven-sleepers2.webp</td><td>كهف أهل الكهف</td><td dir="ltr">Bashar Tabbah</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>seven-sleepers3.webp</td><td>كهف أهل الكهف</td><td dir="ltr">Bashar Tabbah</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>seven-sleepers4.webp</td><td>كهف أهل الكهف</td><td dir="ltr">JoTB</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 3.0</td></tr>
+                        <tr><td>seven-sleepers5.webp</td><td>كهف أهل الكهف</td><td dir="ltr">Aya Reyad</td><td>Wikimedia Commons</td><td dir="ltr">CC BY-SA 4.0</td></tr>
+                        <tr><td>hero.webp</td><td>الصفحة الرئيسية</td><td dir="ltr">AXP Photography</td><td>Pexels</td><td dir="ltr">Pexels License</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2><span class="icon-box"><span class="icon">perm_media</span></span>مصادر الصوت والفيديو والخريطة</h2>
+            <ul class="tech">
+                <li><strong>التعليق الصوتي:</strong> نصوص النبذ كتبها الفريق، وتم توليد الصوت باستخدام ElevenLabs.</li>
+                <li><strong>فيديو البتراء والبحر الميت:</strong> من مصادر مرخّصة.</li>
+                <li><strong>فيديو جبل نيبو:</strong> من ثلاث صور مرخّصة: Osama Shukir Muhammed Amin و Faris El-Gwely (Wikimedia Commons، CC BY-SA 4.0)، و Jeffry Surianto (Pexels).</li>
+                <li><strong>حدود الأردن على الخريطة:</strong> من Natural Earth (ملكية عامة).</li>
+                <li><strong>الخطوط والأيقونات:</strong> IBM Plex Sans Arabic و Material Symbols من Google Fonts.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <strong>دليل الأردن</strong>
+                <p>دليل تفاعلي لأجمل أماكن الأردن، بالصورة والصوت والفيديو.</p>
+            </div>
+            <div>
+                <strong>التصنيفات</strong>
+                <a href="historical.html">تاريخي</a>
+                <a href="nature.html">طبيعة</a>
+                <a href="religious.html">ديني</a>
+            </div>
+            <div>
+                <strong>عن المشروع</strong>
+                <p>مادة الوسائط المتعددة CS281<br>Team Petra · جامعة اليرموك</p>
+                <a href="about.html">المصادر والتراخيص</a>
+            </div>
+        </div>
+        <p class="copyright">© 2026 دليل الأردن · الصور من Wikimedia Commons وPexels وUnsplash وفق تراخيصها.</p>
+    </footer>
+
+    <script src="places.js"></script>
+    <script src="search.js"></script>
+</body>
+
+</html>
